@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20607: Telemedicine Legal Regulation, Rural Access Expansion, and Governance Safety",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20607: Telemedicine Legal Regulation and Open Questions (Drapkina & Shepel, Profil. Med. 2019)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "telemedicine",
+    "health-law",
+    "digital-health",
+    "hlth-20607"
+  ]
+}
