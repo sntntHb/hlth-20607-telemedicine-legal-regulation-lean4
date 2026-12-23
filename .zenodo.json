@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20607: Telemedicine Legal Regulation, Rural Access Expansion, and Governance Safety",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20607: Telemedicine Legal Regulation and Open Questions (Drapkina & Shepel, Profil. Med. 2019)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20607: Telemedicine Legal Regulation, Rural Access Expansion, and Governance Safety",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20607</strong> (O. M. Drapkina and R. N. Shepel, <em>Features of medical care using telemedicine technologies: legal regulation and open questions</em>, <em>Profilakticheskaya Meditsina</em>, 2019, DOI: 10.17116/profmed2019220315), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Telemedicine Legal Regulation, Rural Access Expansion, and Governance Safety</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>telemedicine_rural_consultation_access_expansion</code> (telemedicine rural consultation access expansion) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (2) <code>regulatory_clarity_clinical_adoption_gain</code> shows that for cohort scale <code>C &gt; 0</code>, raising the rate from <code>a0</code> to <code>a1</code> (<code>a0 &lt; a1</code>) yields an exact gain of <code>C(a1 − a0) &gt; 0</code>; (3) <code>telehealth_governance_patient_safety_threshold</code> characterizes the net-benefit threshold <code>0 &lt; q·B − cG ↔ cG &lt; q·B</code>; (4) <code>regional_telemedicine_network_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · g0 i) &lt; finSum (fun i =&gt; N i · g1 i)</code>). A concrete exact-rational witness <code>telemedicine_regulation_witness</code> over <code>RatQ</code> verifies <code>B = 4000, p0 = 100, p1 = 20</code> satisfying <code>B / p1 − B / p0 = 160 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>TelemedicineLegalRegulationResolution.lean</code> (1,165 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20607-telemedicine-legal-regulation-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "health-law",
     "digital-health",
     "hlth-20607"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17116/profmed2019220315",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
